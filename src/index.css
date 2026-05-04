@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 222 47% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 15%;
+
+    --primary: 222 63% 33%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 27% 96%;
+    --secondary-foreground: 222 47% 15%;
+
+    --muted: 220 20% 93%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 18 100% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 72% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 222 63% 33%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 222 63% 15%;
+    --sidebar-foreground: 220 20% 85%;
+    --sidebar-primary: 18 100% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 50% 22%;
+    --sidebar-accent-foreground: 220 20% 95%;
+    --sidebar-border: 222 40% 25%;
+    --sidebar-ring: 18 100% 60%;
+    --sidebar-muted: 222 30% 35%;
+
+    --chart-1: 222 63% 33%;
+    --chart-2: 18 100% 60%;
+    --chart-3: 142 72% 42%;
+    --chart-4: 38 92% 50%;
+    --chart-5: 280 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(222 63% 33%), hsl(222 63% 25%));
+  }
+  .gradient-accent {
+    background: linear-gradient(135deg, hsl(18 100% 60%), hsl(18 100% 50%));
+  }
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-sm border shadow-sm;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 hsl(18 100% 60% / 0.4); }
+  50% { box-shadow: 0 0 12px 4px hsl(18 100% 60% / 0.2); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out both;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

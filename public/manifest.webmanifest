@@ -1,0 +1,19 @@
+{
+  "name": "IntelPro Logistic",
+  "short_name": "IntelPro",
+  "description": "Nigeria logistics intelligence — fleet tracking, CSV routes, GPS, and risk visibility.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1e3a5f",
+  "lang": "en-NG",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+id,label,lat,lng,route_id,order,risk_score
+L1,Apapa gate,6.448,3.360,lagos-abuja,1,82
+L2,Sagamu interchange,6.850,3.650,lagos-abuja,2,70
+L3,Ibadan north,7.420,3.920,lagos-abuja,3,55
+L4,Lokoja bridge,7.800,6.740,lagos-abuja,4,48
+L5,Abuja Jabi,9.076,7.398,lagos-abuja,5,40
+P1,PHC port,4.816,7.050,phc-kano,1,65
+P2,Aba axis,5.120,7.360,phc-kano,2,58
+P3,Enugu,6.440,7.500,phc-kano,3,52
+P4,Kaduna,10.520,7.440,phc-kano,4,60
+P5,Kano,12.002,8.592,phc-kano,5,45
